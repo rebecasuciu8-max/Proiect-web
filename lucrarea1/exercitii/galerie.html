@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- Corectura 1: am adăugat declarația DOCTYPE pentru HTML5. -->
+
+<html lang="ro">
+<!-- Corectura 2: am adăugat elementul html și limba paginii. -->
+
+<head>
+    <!-- Corectura 3: am adăugat head, codificarea UTF-8 și titlul paginii. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria Mea</title>
+</head>
+<body>
+    <!-- Corectura 4: am înlocuit div-ul pentru logo cu un header semantic. -->
+    <header>
+        <!-- Corectura 5: am corectat numele și calea imaginii:
+             Logo.PNG devine img/logo.png. Fișierul a fost redenumit corespunzător. -->
+
+        <!-- Corectura 6: am adăugat atributul alt care lipsea la logo. -->
+        <img src="img/logo.png"
+             alt="Logo Aroma"
+             width="120"
+             height="60">
+    </header>
+
+    <!-- Corectura 7: am grupat conținutul principal în elementul main. -->
+    <main>
+        <h1>Galeria Mea</h1>
+
+        <section id="portrete">
+            <!-- Corectura 8: am înlocuit h4 cu h2,
+                 pentru a nu sări niveluri după h1. -->
+            <h2>Portrete</h2>
+
+            <!-- Corectura 9: am corectat calea și numele fișierului
+                 Portret1.jpg în img/portret1.jpg. -->
+
+            <!-- Corectura 10: am înlocuit alt="Portret 1"
+                 cu o descriere a imaginii. -->
+            <img src="img/portret1.jpg"
+                 alt="Portretul unei femei în aer liber, la apus"
+                 width="320"
+                 height="400">
+        </section>
+
+        <!-- Corectura 11: am schimbat id="natura" în id="produse",
+             deoarece secțiunea conține fotografii de produs. -->
+        <section id="produse">
+            <h2>Poze produs</h2>
+
+            <!-- Corectura 12: am corectat calea și numele fișierului
+                 Produsfinal1.jpg în img/produsfinal1.jpg. -->
+
+            <!-- Corectura 13: am înlocuit alt="Natură 1"
+                 cu o descriere corespunzătoare fotografiei de produs. -->
+           <img src="img/produsfinal1.jpg"
+     alt="Automobil BMW roșu fotografiat din față într-o parcare"
+     width="320">
+</section>
+
+<!-- Corectura 14: am înlocuit butonul cu un link,
+     deoarece navigarea către altă pagină se face cu a. -->
+<p><a href="contact.html">Contact</a></p>
+    </main>
+</body>
+<!-- Corectura 15: am completat eticheta de închidere html,
+     căreia îi lipsea caracterul >. -->
+</html>
