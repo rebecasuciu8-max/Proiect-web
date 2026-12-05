@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Video și audio</title>
+</head>
+<body>
+    <h2>Video</h2>
+    <video controls width="480" height="300"
+           poster="img/cafenea.jpg" preload="metadata">
+        <source src="media/prezentare.mp4" type="video/mp4">
+        <source src="media/prezentare.webm" type="video/webm">
+        Browserul tău nu poate reda acest video.
+    </video>
+
+    <h2>Imagine cu legendă</h2>
+    <figure>
+        <img src="img/cafenea.jpg" alt="Interiorul cafenelei, cu mese de lemn"
+             width="320" height="200" loading="lazy">
+        <figcaption>Salonul principal, deschis din 2024.</figcaption>
+    </figure>
+
+    <audio controls>
+        <source src="media/ambient.mp3" type="audio/mpeg">
+        Browserul tău nu poate reda acest fișier audio.
+    </audio>
+    <iframe src="https://www.google.com/maps?q=Oradea&amp;output=embed"
+        width="600" height="350" loading="lazy"
+        title="Harta cu locația cafenelei"></iframe>
+</body>
+</html>

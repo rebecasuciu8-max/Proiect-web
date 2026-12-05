@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Validare comandă</title>
+</head>
+<body>
+    <h1>Formular de comandă</h1>
+
+    <form action="validare.html" method="get">
+        <p>
+            <label for="telefon">Telefon mobil *</label>
+            <input type="tel" id="telefon" name="telefon" required
+                   pattern="07[0-9]{8}"
+                   title="Introdu 10 cifre, începând cu 07.">
+        </p>
+
+        <p>
+            <label for="cod-postal">Cod poștal *</label>
+            <input type="text" id="cod-postal" name="cod-postal" required
+                   pattern="[0-9]{6}" title="Introdu exact 6 cifre.">
+        </p>
+
+        <p>
+            <label for="cod-promo">Cod promoțional</label>
+            <input type="text" id="cod-promo" name="cod-promo"
+                   pattern="[A-Z0-9]{6}"
+                   title="Introdu exact 6 caractere, folosind litere mari sau cifre.">
+        </p>
+
+        <p>
+            <label for="ora">Ora livrării *</label>
+            <input type="time" id="ora" name="ora" required
+                   min="08:00" max="19:00">
+        </p>
+
+        <p>
+            <label for="bucati">Număr de bucăți *</label>
+            <input type="number" id="bucati" name="bucati" required
+                   min="1" max="12" value="1">
+        </p>
+
+        <button type="submit">Trimite comanda</button>
+    </form>
+</body>
+</html>

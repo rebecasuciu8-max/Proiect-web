@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Abonare la newsletter</title>
+</head>
+<body>
+    <h1>Abonare la newsletter</h1>
+
+    <form action="newsletter.html" method="get">
+        <p>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <fieldset>
+            <legend>Cât de des vrei să primești mesaje?</legend>
+            <label>
+                <input type="radio" name="frecventa" value="saptamanal" checked>
+                Săptămânal
+            </label>
+            <label>
+                <input type="radio" name="frecventa" value="lunar">
+                Lunar
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Ce te interesează?</legend>
+            <label><input type="checkbox" name="interes" value="cafea"> Cafea</label>
+            <label><input type="checkbox" name="interes" value="deserturi"> Deserturi</label>
+            <label><input type="checkbox" name="interes" value="evenimente"> Evenimente</label>
+        </fieldset>
+
+        <p><button type="submit">Abonează-mă</button></p>
+    </form>
+</body>
+</html>

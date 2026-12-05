@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Validare</title>
+</head>
+<body>
+    <h1>Creează cont</h1>
+    <form action="#">
+        <p>
+            <label for="nume">Nume complet *</label>
+            <input type="text" id="nume" name="nume" required minlength="3">
+        </p>
+        <p>
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required
+                   placeholder="nume@exemplu.ro">
+        </p>
+        <p>
+            <label for="telefon">Telefon</label>
+            <input type="tel" id="telefon" name="telefon"
+                   pattern="07[0-9]{8}" placeholder="07xxxxxxxx">
+        </p>
+        <p>
+            <label for="varsta">Vârsta *</label>
+            <input type="number" id="varsta" name="varsta" required min="16" max="99">
+        </p>
+        <button type="submit">Creează cont</button>
+    </form>
+</body>
+</html>

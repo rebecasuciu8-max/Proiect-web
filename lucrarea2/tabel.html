@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabel</title>
+    <!-- doar ca să vedem marginile celulelor; CSS îl învățăm în Lucrarea 3 -->
+    <style>
+        table, th, td {
+            border: 1px solid #999;
+            border-collapse: collapse;
+            padding: 6px;
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Prețuri cafea (lei)</caption>
+        <thead>
+            <tr>
+                <th scope="col">Produs</th>
+                <th scope="col">Mic</th>
+                <th scope="col">Mare</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Espresso</th>
+                <td>9</td>
+                <td>12</td>
+            </tr>
+            <tr>
+                <th scope="row">Flat white</th>
+                <td>14</td>
+                <td>17</td>
+            </tr>
+            <tr>
+                <th scope="row">Ceai</th>
+                <td colspan="2">10 (o singură mărime)</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

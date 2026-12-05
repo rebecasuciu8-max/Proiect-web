@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Alegeri</title>
+</head>
+<body>
+    <form action="#">
+        <p>
+            <label for="oras">Orașul tău:</label>
+            <select id="oras" name="oras">
+                <option value="">— alege —</option>
+                <option value="oradea" selected>Oradea</option>
+                <option value="cluj">Cluj-Napoca</option>
+                <option value="timisoara">Timișoara</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Cum preferi cafeaua?</legend>
+            <label><input type="radio" name="tip" value="scurta" checked> Scurtă</label>
+            <label><input type="radio" name="tip" value="lunga"> Lungă</label>
+            <label><input type="radio" name="tip" value="cu-lapte"> Cu lapte</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Ce adaugi?</legend>
+            <label><input type="checkbox" name="extra" value="zahar" checked> Zahăr</label>
+            <label><input type="checkbox" name="extra" value="scortisoara"> Scorțișoară</label>
+            <label><input type="checkbox" name="extra" value="frisca" checked> Frișcă</label>
+        </fieldset>
+    </form>
+</body>
+</html>

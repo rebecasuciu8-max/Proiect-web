@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Comandă rapidă</title>
+</head>
+<body>
+    <h1>Comandă rapidă</h1>
+
+    <form action="comanda.html" method="post">
+        <p>
+            <!-- Corectura 1: am legat eticheta Nume de câmp prin for și id. -->
+            <label for="nume">Nume:</label>
+            <!-- Corectura 2: am adăugat name pentru ca formularul să trimită numele. -->
+            <input type="text" id="nume" name="nume">
+        </p>
+
+        <p>
+            <!-- Corectura 3: am legat eticheta E-mail de câmp prin for și id. -->
+            <label for="email">E-mail</label>
+            <!-- Corectura 4: am folosit type="email" pentru verificarea adresei. -->
+            <input type="email" id="email" name="email">
+        </p>
+
+        <p>
+            <!-- Corectura 5: am adăugat o etichetă vizibilă pentru telefon. -->
+            <label for="telefon">Telefon</label>
+            <!-- Corectura 6: am folosit tipul tel pentru numărul de telefon. -->
+            <input type="tel" id="telefon" name="telefon">
+        </p>
+
+        <!-- Corectura 7: am grupat opțiunile de mărime cu fieldset și legend. -->
+        <fieldset>
+            <legend>Mărime:</legend>
+
+            <!-- Corectura 8: am folosit același name pentru o singură alegere. -->
+            <!-- Corectura 9: am pus fiecare opțiune în label pentru a putea apăsa pe text. -->
+            <label><input type="radio" name="marime" value="mic"> Mic</label>
+            <label><input type="radio" name="marime" value="mare"> Mare</label>
+        </fieldset>
+
+        <p>
+            <!-- Corectura 10: am schimbat id-ul în mesaj ca să corespundă cu for. -->
+            <label for="mesaj">Mesaj</label><br>
+            <!-- Corectura 11: am folosit textarea pentru un mesaj pe mai multe rânduri. -->
+            <textarea id="mesaj" name="mesaj" rows="4" cols="40"></textarea>
+        </p>
+
+        <!-- Corectura 12: am mutat butonul în formular și am precizat tipul submit. -->
+        <button type="submit">Trimite</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Cont de student</title>
+</head>
+<body>
+    <h1>Creează un cont de student</h1>
+
+    <form action="cont.html" method="post">
+        <p>
+            <label for="nume">Nume complet *</label>
+            <input type="text" id="nume" name="nume" required minlength="3">
+        </p>
+
+        <p>
+            <label for="email">E-mail *</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+            <label for="parola">Parolă (minimum 8 caractere) *</label>
+            <input type="password" id="parola" name="parola" required minlength="8">
+        </p>
+
+        <p>
+            <label for="data-nasterii">Data nașterii</label>
+            <input type="date" id="data-nasterii" name="data-nasterii">
+        </p>
+
+        <p>
+            <label for="an">Anul de studiu *</label>
+            <select id="an" name="an" required>
+                <option value="">— alege —</option>
+                <option value="1">Anul I</option>
+                <option value="2">Anul II</option>
+                <option value="3">Anul III</option>
+            </select>
+        </p>
+
+        <fieldset>
+            <legend>Cum ai aflat de noi?</legend>
+            <label><input type="radio" name="sursa" value="prieteni"> De la prieteni</label>
+            <label><input type="radio" name="sursa" value="facebook"> Facebook</label>
+            <label><input type="radio" name="sursa" value="altceva" checked> Altceva</label>
+        </fieldset>
+
+        <p>
+            <label>
+                <input type="checkbox" name="termeni" required>
+                Accept termenii și condițiile *
+            </label>
+        </p>
+
+        <button type="submit">Creează cont</button>
+        <button type="reset">Golește formularul</button>
+    </form>
+</body>
+</html>
