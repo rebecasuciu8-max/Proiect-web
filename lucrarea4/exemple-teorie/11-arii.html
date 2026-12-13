@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Arii cu nume</title>
+    <link rel="stylesheet" href="_cutii.css">
+    <style>
+        .pagina {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            grid-template-areas:
+                "antet  antet"
+                "lateral continut"
+                "subsol subsol";
+            gap: 10px;
+        }
+        header { grid-area: antet; }
+        aside  { grid-area: lateral; }
+        main   { grid-area: continut; height: 140px; }
+        footer { grid-area: subsol; }
+    </style>
+</head>
+<body>
+    <div class="pagina">
+        <header class="cutie">header (antet)</header>
+        <aside class="cutie" style="background:#d9a441;color:#2b2118">aside (lateral)</aside>
+        <main class="cutie" style="background:#2e8b57">main (continut)</main>
+        <footer class="cutie" style="background:#2f6db5">footer (subsol)</footer>
+    </div>
+</body>
+</html>

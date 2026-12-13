@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>position</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f2ece4; }
+        .card {
+            position: relative;          /* reper pentru eticheta din interior */
+            width: 260px;
+            background: #fff;
+            padding: 24px 20px 20px;
+            border-radius: 12px;
+        }
+        .card h3 { margin: 0 0 8px; color: #6b3e26; }
+        .eticheta {
+            position: absolute;          /* scoasă din flux, așezată față de card */
+            top: -12px;
+            right: 16px;
+            background: #d9a441;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <article class="card">
+        <span class="eticheta">Popular</span>
+        <h3>Pachet Standard</h3>
+        <p>4 ore de fotografiere, 100 de fotografii editate.</p>
+    </article>
+</body>
+</html>

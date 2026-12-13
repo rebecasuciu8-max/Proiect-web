@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>direcție și wrap</title>
+    <link rel="stylesheet" href="_cutii.css">
+    <style>
+        .container { display: flex; gap: 10px; }
+        .coloana { flex-direction: column; }
+        .wrap { flex-wrap: wrap; }
+    </style>
+</head>
+<body>
+    <p class="eticheta-ex">flex-direction: column — unul sub altul</p>
+    <div class="container coloana"><div class="cutie">Unu</div><div class="cutie">Doi</div><div class="cutie">Trei</div></div>
+    <p class="eticheta-ex">fără flex-wrap — se înghesuie pe un rând</p>
+    <div class="container "><div class="cutie">Produs 1</div><div class="cutie">Produs 2</div><div class="cutie">Produs 3</div><div class="cutie">Produs 4</div><div class="cutie">Produs 5</div><div class="cutie">Produs 6</div><div class="cutie">Produs 7</div></div>
+    <p class="eticheta-ex">flex-wrap: wrap — trec pe rândul următor</p>
+    <div class="container wrap"><div class="cutie">Produs 1</div><div class="cutie">Produs 2</div><div class="cutie">Produs 3</div><div class="cutie">Produs 4</div><div class="cutie">Produs 5</div><div class="cutie">Produs 6</div><div class="cutie">Produs 7</div></div>
+</body>
+</html>
