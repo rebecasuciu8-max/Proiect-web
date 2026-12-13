@@ -1,0 +1,15 @@
+/* Variabila pentru culoarea aurie este definita o singura data. */
+:root { --auriu: #d4af37; }
+
+h1, h2, .price-card h3 { color: var(--auriu); }
+.popular-badge { background-color: var(--auriu); color: #0d0d0d; }
+button { background-color: #ffbb00; box-shadow: 0 4px 12px rgb(212 175 55); }
+
+/* Varianta finala a animatiei: cursorul clipeste prin transparenta. */
+.typing-text {
+    border-right: 3px solid var(--auriu);
+    animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+    50% { border-color: transparent; }
+}

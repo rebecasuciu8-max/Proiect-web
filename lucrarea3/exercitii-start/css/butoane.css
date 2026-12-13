@@ -1,0 +1,18 @@
+body { font-family: Arial, sans-serif; padding: 20px; }
+.buton {
+    display: inline-block;
+    background-color: #6b3e26;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: 2px solid #6b3e26;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+}
+.buton:hover { background-color: #d9a441; color: #2b2118; }
+.buton:focus-visible { outline: 3px solid #2f6db5; outline-offset: 3px; }
+.buton-secundar { background-color: transparent; color: #6b3e26; }
+.buton-secundar:hover { background-color: #6b3e26; color: #ffffff; }

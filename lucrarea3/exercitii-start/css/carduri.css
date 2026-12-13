@@ -1,0 +1,15 @@
+* { box-sizing: content-box; }
+.card {
+    width: 260px;
+    padding: 20px;
+    border: 2px solid #cccccc;
+    margin: 16px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+}
+.pret { font-size: 1.25rem; font-weight: bold; }
+.card.recomandat { border-color: #d9a441; background-color: #fbf7f2; }
+
+/* Calcul: 260 + 40 (padding) + 4 (chenar) + 32 (margin) = 336px.
+   Cu box-sizing: border-box: 260 + 32 (margin) = 292px. */
