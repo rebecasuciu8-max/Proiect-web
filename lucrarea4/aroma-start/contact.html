@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact și rezervări la Cafeneaua Aroma">
+    <title>Contact | Cafeneaua Aroma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Inter:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo Cafeneaua Aroma" width="120" height="60">
+        <nav>
+            <ul>
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="meniu.html">Meniu</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact și rezervări</h1>
+
+        <section id="rezervare">
+            <h2>Rezervă o masă</h2>
+            <form action="contact.html" method="get" id="form-rezervare">
+                <p>
+                    <label for="nume">Nume complet *</label>
+                    <input type="text" id="nume" name="nume" required minlength="3">
+                </p>
+                <p>
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="telefon">Telefon</label>
+                    <input type="tel" id="telefon" name="telefon" pattern="07[0-9]{8}" placeholder="07xxxxxxxx">
+                </p>
+                <p>
+                    <label for="data">Data *</label>
+                    <input type="date" id="data" name="data" required>
+                </p>
+                <p>
+                    <label for="ora">Ora *</label>
+                    <input type="time" id="ora" name="ora" required min="08:00" max="19:00">
+                </p>
+                <p>
+                    <label for="persoane">Număr de persoane *</label>
+                    <input type="number" id="persoane" name="persoane" required min="1" max="12" value="2">
+                </p>
+                <p>
+                    <label for="zona">Zona preferată</label>
+                    <select id="zona" name="zona">
+                        <option value="">Fără preferință</option>
+                        <option value="interior">Interior</option>
+                        <option value="terasa">Terasă</option>
+                        <option value="liniste">Zona de lucru (liniște)</option>
+                    </select>
+                </p>
+
+                <fieldset>
+                    <legend>Ocazie</legend>
+                    <label><input type="radio" name="ocazie" value="intalnire" checked> Întâlnire</label>
+                    <label><input type="radio" name="ocazie" value="aniversare"> Aniversare</label>
+                    <label><input type="radio" name="ocazie" value="business"> Business</label>
+                </fieldset>
+
+                <p>
+                    <label for="mesaj">Mesaj</label><br>
+                    <textarea id="mesaj" name="mesaj" rows="4" cols="40" maxlength="500"></textarea>
+                </p>
+                <p>
+                    <label>
+                        <input type="checkbox" name="acord" required>
+                        Sunt de acord cu prelucrarea datelor pentru această rezervare *
+                    </label>
+                </p>
+                <button type="submit" class="buton">Trimite rezervarea</button>
+            </form>
+        </section>
+
+        <section id="program">
+            <h2>Program</h2>
+            <table>
+                <caption>Programul cafenelei</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Zile</th>
+                        <th scope="col">Deschis</th>
+                        <th scope="col">Închis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Luni – Vineri</th>
+                        <td>8:00</td>
+                        <td>20:00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sâmbătă – Duminică</th>
+                        <td>10:00</td>
+                        <td>18:00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="locatie">
+            <h2>Unde ne găsești</h2>
+            <address>
+                Str. Republicii nr. 10, Oradea<br>
+                Telefon: <a href="tel:+40700000000">0700 000 000</a><br>
+                E-mail: <a href="mailto:salut@aroma.ro">salut@aroma.ro</a>
+            </address>
+            <iframe src="https://www.google.com/maps?q=Oradea&amp;output=embed"
+                    width="600" height="350" loading="lazy"
+                    title="Harta cu locația cafenelei Aroma"></iframe>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Cafeneaua Aroma · <a href="mailto:salut@aroma.ro">salut@aroma.ro</a></p>
+    </footer>
+</body>
+</html>

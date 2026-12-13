@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>auto-fit</title>
+    <link rel="stylesheet" href="_cutii.css">
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cutie">Produs 1</div><div class="cutie">Produs 2</div><div class="cutie">Produs 3</div>
+        <div class="cutie">Produs 4</div><div class="cutie">Produs 5</div><div class="cutie">Produs 6</div>
+    </div>
+</body>
+</html>
