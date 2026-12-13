@@ -1,0 +1,29 @@
+/* Exercițiul 3 — această pagină iese din ecran pe telefon. Găsiți și reparați problemele. */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #eef3ee;
+    color: #1e2b22;
+    box-sizing: border-box;
+}
+*, *::before, *::after { box-sizing: inherit; }
+.container {
+    /* Reparația 1: width fix depășea ecranul; max-width păstrează limita pe desktop. */
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+}
+/* Reparația 2: titlul fix de 64px era prea lat pe telefon; clamp îl face fluid. */
+h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3rem); color: #2e6b45; }
+/* Reparația 3: imaginea fixă de 800px ieșea din ecran; se adaptează containerului. */
+.poza { display: block; width: 100%; max-width: 800px; height: auto; }
+/* Reparația 4: coloanele flex nu se puteau muta pe rând nou; activăm flex-wrap. */
+.coloane { display: flex; flex-wrap: wrap; gap: 20px; }
+/* Reparația 5: lățimea fixă și flex-shrink:0 forțau coloanele să depășească ecranul. */
+.coloana { flex: 1 1 220px; min-width: 0; background: #e3eee6; padding: 16px; border-radius: 10px; }
+.buton {
+    display: inline-block; margin-top: 20px; padding: 14px 40px;
+    background: #2e6b45; color: #fff; text-decoration: none; border-radius: 8px;
+}

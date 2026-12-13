@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tranziții</title>
+    <link rel="stylesheet" href="_demo.css">
+    <style>
+        .buton {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #6b3e26;
+            color: #fff;
+            border-radius: 10px;
+            text-decoration: none;
+            /* ce proprietăți se animă și în cât timp */
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+        .buton:hover {
+            background-color: #d9a441;
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="buton">Treceți cu mouse-ul</a>
+</body>
+</html>
