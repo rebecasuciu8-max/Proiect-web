@@ -1,7 +1,0 @@
-/* stil comun pentru exemplele din capitolul 2: doar ca să se vadă cutiile */
-body { font-family: Arial, sans-serif; margin: 12px; color: #2b2118; }
-.cutie { background: #6b3e26; color: #fff; padding: 14px 16px; border-radius: 8px; font-weight: bold; }
-.cutie:nth-child(2) { background: #d9a441; color: #2b2118; }
-.cutie:nth-child(3) { background: #2e8b57; }
-.cutie:nth-child(4) { background: #2f6db5; }
-.eticheta-ex { font: bold 13px monospace; color: #6f6258; margin: 4px 0; }
