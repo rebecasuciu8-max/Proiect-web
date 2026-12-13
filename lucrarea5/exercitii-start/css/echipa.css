@@ -1,0 +1,35 @@
+/* Exercițiul 1 — stilul de bază este dat; adăugați grila mobile first */
+body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #fbf7f2; color: #2b2118; }
+h1 { color: #6b3e26; }
+.membru { background: #fff; border-radius: 12px; padding: 20px; text-align: center; }
+.membru h2 { font-size: 1.1rem; margin: 10px 0 4px; }
+.membru p { margin: 0; color: #6f6258; }
+.avatar {
+    width: 72px; height: 72px; margin: 0 auto; border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    background: #6b3e26; color: #fff; font-weight: bold; font-size: 1.4rem;
+}
+
+/* Scrieți de aici în jos */
+
+/* Grila de bază: pe telefon membrii sunt într-o singură coloană. */
+.echipa {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* De la 600px: două coloane. */
+@media (min-width: 600px) {
+    .echipa {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* De la 900px: patru coloane și spațiu mai mare în jurul paginii. */
+@media (min-width: 900px) {
+    .echipa {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    body { padding: 40px; }
+}

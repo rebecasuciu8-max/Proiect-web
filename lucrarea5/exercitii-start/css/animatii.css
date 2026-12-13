@@ -1,0 +1,56 @@
+/* Exercițiul 5 — aspectul static este dat; adăugați animațiile */
+body { font-family: Arial, sans-serif; margin: 0; padding: 24px; color: #2b2118; }
+h2 { font-size: 1.1rem; margin-top: 28px; }
+.incarcare {
+    width: 48px; height: 48px; border-radius: 50%;
+    border: 6px solid #e3d8cc; border-top-color: #6b3e26;
+}
+.notificare {
+    display: inline-block; padding: 14px 20px; border-radius: 10px;
+    background: #2e8b57; color: #fff; font-weight: bold;
+}
+.eticheta {
+    display: inline-block; padding: 2px 10px; border-radius: 999px;
+    background: #d9a441; font-size: 0.85rem; font-weight: bold;
+}
+
+/* Scrieți de aici în jos */
+
+/* Cercul se rotește continuu, cu o rotație pe secundă. */
+@keyframes roteste {
+    to { transform: rotate(360deg); }
+}
+.incarcare {
+    animation: roteste 1s linear infinite;
+}
+
+/* Notificarea intră din dreapta și apare o singură dată la încărcare. */
+@keyframes intra {
+    from { opacity: 0; transform: translateX(100px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+.notificare {
+    animation: intra 0.6s ease-out both;
+}
+
+/* Eticheta pulsează la fiecare 1.5 secunde. */
+@keyframes pulseaza {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.15); }
+}
+.eticheta {
+    animation: pulseaza 1.5s ease-in-out infinite;
+}
+
+/* Oprim toate animațiile dacă utilizatorul preferă mișcare redusă. */
+@media (prefers-reduced-motion: reduce) {
+    .incarcare,
+    .notificare,
+    .eticheta {
+        animation: none;
+    }
+    .notificare {
+        opacity: 1;
+        transform: none;
+    }
+}

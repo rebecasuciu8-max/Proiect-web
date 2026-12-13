@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformări</title>
+    <link rel="stylesheet" href="_demo.css">
+    <style>
+        .rand { display: flex; gap: 40px; padding: 20px; }
+        .cutie { width: 90px; height: 90px; display: grid; place-items: center; text-align: center; }
+        .t1 { transform: translateX(20px); }   /* mută la dreapta */
+        .t2 { transform: rotate(15deg); }      /* rotește */
+        .t3 { transform: scale(1.2); }         /* mărește */
+        .t4 { transform: translateY(-10px) scale(0.9); }   /* combinate */
+    </style>
+</head>
+<body>
+    <div class="rand">
+        <div class="cutie t1">translateX</div>
+        <div class="cutie t2">rotate</div>
+        <div class="cutie t3">scale</div>
+        <div class="cutie t4">două</div>
+    </div>
+</body>
+</html>
