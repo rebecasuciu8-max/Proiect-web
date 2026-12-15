@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercițiul 2 — Sarcini</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/ex2.js" defer></script>
+</head>
+<body>
+    <h1>Exercițiul 2 — Sarcini</h1>
+    <form id="formular" class="panou">
+        <label for="text">Sarcină nouă</label>
+        <input type="text" id="text" name="text">
+        <label for="prioritate">Prioritate</label>
+        <select id="prioritate" name="prioritate">
+            <option value="mica">Mică</option>
+            <option value="medie" selected>Medie</option>
+            <option value="mare">Mare</option>
+        </select>
+        <button type="submit">Adaugă</button>
+    </form>
+    <p class="mesaj" id="sumar"></p>
+    <ul class="lista" id="lista"></ul>
+</body>
+</html>

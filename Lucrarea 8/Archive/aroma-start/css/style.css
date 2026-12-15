@@ -1,0 +1,396 @@
+/* =========================================================
+   Cafeneaua Aroma — foaia de stil (Lucrarea 3)
+   ========================================================= */
+
+/* ===== 1. Variabile: toată identitatea vizuală într-un singur loc ===== */
+:root {
+    --culoare-principala: #6b3e26;   /* maro cafea */
+    --culoare-accent: #d9a441;       /* auriu caramel */
+    --culoare-fundal: #fbf7f2;       /* crem */
+    --culoare-suprafata: #ffffff;    /* fundalul cardurilor */
+    --culoare-text: #2b2118;
+    --culoare-text-secundar: #6f6258;
+    --culoare-chenar: #e3d8cc;
+
+    --font-titluri: "Lora", Georgia, serif;
+    --font-text: "Inter", Arial, sans-serif;
+
+    --spatiu: 1rem;
+    --raza: 12px;
+    --umbra: 0 4px 16px rgb(43 33 24 / 0.08);
+}
+
+/* ===== 2. Reset minimal ===== */
+*, *::before, *::after { box-sizing: border-box; }
+img { max-width: 100%; height: auto; }
+
+/* ===== 3. Pagina și textul ===== */
+body {
+    margin: 0;
+    font-family: var(--font-text);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--culoare-text);
+    background-color: var(--culoare-fundal);
+}
+main {
+    max-width: 900px;          /* conținutul nu se întinde pe ecrane foarte late */
+    margin: 0 auto;            /* centrat pe orizontală */
+    padding: calc(var(--spatiu) * 2) var(--spatiu);
+}
+h1, h2, h3 {
+    font-family: var(--font-titluri);
+    color: var(--culoare-principala);
+    line-height: 1.2;
+    margin: 0 0 calc(var(--spatiu) * 0.75);
+}
+h1 { font-size: 2.5rem; }
+h2 { font-size: 1.75rem; margin-top: calc(var(--spatiu) * 2); }
+h3 { font-size: 1.25rem; }
+
+/* ===== 4. Link-uri și stări ===== */
+a { color: var(--culoare-principala); }
+a:hover { color: var(--culoare-accent); }
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--culoare-accent);
+    outline-offset: 2px;
+}
+
+/* ===== 5. Antetul și meniul (așezarea pe rând o facem în Lucrarea 4; adaptarea pentru telefon în Lucrarea 5) ===== */
+header {
+    background-color: var(--culoare-suprafata);
+    border-bottom: 3px solid var(--culoare-accent);
+    padding: var(--spatiu) calc(var(--spatiu) * 1.5);
+}
+nav ul {
+    list-style: none;          /* fără buline */
+    margin: 0;
+    padding: 0;
+}
+nav li {
+    display: inline-block;     /* elementele listei stau unul lângă altul */
+    margin-right: calc(var(--spatiu) * 1.5);
+}
+nav a {
+    text-decoration: none;
+    font-weight: 600;
+}
+nav a[aria-current="page"] {
+    border-bottom: 3px solid var(--culoare-accent);
+}
+
+/* ===== 6. Componente refolosibile ===== */
+.card {
+    background-color: var(--culoare-suprafata);
+    padding: calc(var(--spatiu) * 1.5);
+    margin-bottom: var(--spatiu);
+    border-radius: var(--raza);
+    box-shadow: var(--umbra);
+}
+.pret {
+    font-weight: 600;
+    color: var(--culoare-principala);
+}
+.buton {
+    display: inline-block;
+    padding: 0.75em 1.5em;
+    background-color: var(--culoare-principala);
+    color: #ffffff;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    border-radius: var(--raza);
+    cursor: pointer;
+}
+.buton:hover {
+    background-color: var(--culoare-accent);
+    color: var(--culoare-text);
+}
+
+/* ===== 7. Formulare ===== */
+label { font-weight: 600; }
+input, select, textarea {
+    display: block;            /* câmpul trece sub etichetă */
+    width: 100%;
+    max-width: 420px;
+    margin-top: 0.3rem;
+    padding: 0.6em 0.8em;
+    font: inherit;
+    border: 1px solid var(--culoare-chenar);
+    border-radius: 8px;
+    background-color: var(--culoare-suprafata);
+}
+input[type="radio"], input[type="checkbox"] {
+    display: inline;           /* bifele rămân lângă text */
+    width: auto;
+    margin-right: 0.4rem;
+}
+fieldset {
+    border: 1px solid var(--culoare-chenar);
+    border-radius: 8px;
+    margin: var(--spatiu) 0;
+}
+fieldset label { font-weight: 400; margin-right: var(--spatiu); }
+
+/* ===== 8. Tabele ===== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 520px;
+    background-color: var(--culoare-suprafata);
+}
+caption { text-align: left; font-weight: 600; padding-bottom: 0.5rem; }
+th, td {
+    padding: 0.6em 0.8em;
+    border-bottom: 1px solid var(--culoare-chenar);
+    text-align: left;
+}
+thead th { background-color: var(--culoare-principala); color: #ffffff; }
+
+/* ===== 9. Imagini, video, hartă ===== */
+figure { margin: var(--spatiu) 0; }
+figcaption { color: var(--culoare-text-secundar); font-size: 0.9rem; }
+video, iframe { max-width: 100%; border: 0; border-radius: var(--raza); }
+address { font-style: normal; margin-bottom: var(--spatiu); }
+
+/* ===== 10. Subsolul ===== */
+footer {
+    background-color: var(--culoare-principala);
+    color: #ffffff;
+    text-align: center;
+    padding: calc(var(--spatiu) * 1.5);
+    margin-top: calc(var(--spatiu) * 2);
+}
+footer a { color: var(--culoare-accent); }
+
+/* =========================================================
+   Lucrarea 4 — așezarea elementelor cu Flexbox și Grid
+   ========================================================= */
+
+/* ===== 11. Structura paginii: footer-ul stă jos ===== */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;    /* header, main, footer unul sub altul */
+}
+main {
+    flex: 1;                   /* main ocupă tot spațiul rămas, deci footer-ul coboară */
+    width: 100%;
+}
+
+/* ===== 12. Antetul: logo în stânga, meniu în dreapta ===== */
+.antet {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spatiu);
+    position: sticky;          /* rămâne sus când derulăm */
+    top: 0;
+    z-index: 10;               /* deasupra conținutului */
+}
+.logo img { display: block; }
+.meniu {
+    display: flex;
+    gap: calc(var(--spatiu) * 1.5);
+}
+.meniu li { margin-right: 0; }   /* spațiul îl dă acum gap */
+
+/* ===== 13. Grila de produse și cardul ===== */
+.produse {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: calc(var(--spatiu) * 1.5);
+}
+.produs {
+    display: flex;
+    flex-direction: column;    /* conținutul cardului, unul sub altul */
+    position: relative;        /* reper pentru etichetă */
+    margin-bottom: 0;
+}
+.produs img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;         /* imaginea umple caseta fără să se deformeze */
+    border-radius: 8px;
+    margin-bottom: var(--spatiu);
+}
+.produs .buton {
+    margin-top: auto;          /* butonul coboară la baza cardului */
+    align-self: flex-start;    /* nu se lățește pe toată lățimea */
+}
+.eticheta {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: var(--culoare-accent);
+    color: var(--culoare-text);
+    padding: 0.2rem 0.8rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ===== 14. Recomandările pe pagina principală: două coloane ===== */
+.recomandari {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: var(--spatiu);
+}
+.recomandari h2 { grid-column: 1 / -1; }   /* titlul ocupă toate coloanele */
+.recomandari .card { margin-bottom: 0; }
+
+/* =========================================================
+   Lucrarea 5 — adaptarea pentru telefon, tranziții și animații
+   ========================================================= */
+
+/* ===== 15. Dimensiuni fluide: titluri, video, hartă ===== */
+h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3.25rem); }   /* între 32px și 52px */
+h2 { font-size: clamp(1.4rem, 1.1rem + 1.5vw, 1.75rem); }
+video { width: 100%; height: auto; }
+iframe { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+
+/* ===== 16. Antetul: întâi telefonul, apoi ecranele late ===== */
+.antet {
+    flex-direction: column;    /* pe telefon: logo deasupra, meniul dedesubt */
+    gap: 0.5rem;
+    padding: 0.75rem var(--spatiu);
+    position: static;          /* pe telefon nu ocupă ecranul la derulare */
+}
+.meniu { gap: 1.25rem; }
+@media (min-width: 700px) {
+    .antet {
+        flex-direction: row;   /* de la 700px în sus: totul pe un rând */
+        padding: var(--spatiu) calc(var(--spatiu) * 1.5);
+        position: sticky;
+    }
+    .meniu { gap: calc(var(--spatiu) * 1.5); }
+}
+
+/* ===== 17. Secțiunea de prezentare (hero) ===== */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: clamp(3rem, 10vw, 7rem) 1.5rem;
+    border-radius: var(--raza);
+    color: #ffffff;
+    /* un strat maro semitransparent peste fotografie, ca textul să se citească */
+    background: linear-gradient(rgb(43 33 24 / 0.6), rgb(43 33 24 / 0.6)),
+                url("../img/cafenea.jpg") center / cover;
+}
+.hero h1 { color: #ffffff; }
+.hero-text { max-width: 34rem; }
+.hero .buton { background-color: var(--culoare-accent); color: var(--culoare-text); }
+
+/* ===== 18. Formularul: o coloană pe telefon, două pe ecrane late ===== */
+.formular {
+    display: grid;
+    gap: 0 1.5rem;
+}
+.formular input, .formular select, .formular textarea { max-width: none; }
+.formular .lat { grid-column: 1 / -1; }   /* câmpurile late ocupă tot rândul */
+.formular button { justify-self: start; }
+@media (min-width: 700px) {
+    .formular { grid-template-columns: 1fr 1fr; }
+}
+
+/* ===== 19. Tranziții și animații ===== */
+.buton {
+    transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+.buton:hover { transform: translateY(-2px); }
+.produs {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.produs:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgb(43 33 24 / 0.16);
+}
+@keyframes apare {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.hero-text { animation: apare 0.8s ease-out both; }
+@keyframes puls {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.1); }
+}
+.eticheta { animation: puls 2s ease-in-out infinite; }
+
+/* ===== 20. Respectăm utilizatorii care nu vor animații ===== */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* =========================================================
+   Lucrarea 7 — elemente controlate din JavaScript
+   ========================================================= */
+
+/* ===== 21. Butonul de meniu pe telefon ===== */
+.antet {
+    flex-direction: row;          /* pe telefon: logo stânga, buton dreapta */
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.meniu-buton {
+    font: inherit;
+    font-weight: 600;
+    padding: 0.5em 0.9em;
+    background: none;
+    color: var(--culoare-principala);
+    border: 2px solid var(--culoare-principala);
+    border-radius: var(--raza);
+    cursor: pointer;
+}
+.antet nav { display: none; width: 100%; }        /* ascuns până la click */
+.antet nav.deschis { display: block; }             /* clasa pusă din JavaScript */
+.antet .meniu { flex-direction: column; gap: 0; }
+.antet .meniu a { display: block; padding: 0.6rem 0; }
+@media (min-width: 700px) {
+    .meniu-buton { display: none; }
+    .antet nav { display: block; width: auto; }
+    .antet .meniu { flex-direction: row; gap: calc(var(--spatiu) * 1.5); }
+    .antet .meniu a { padding: 0; }
+}
+
+/* ===== 22. Filtre și căutare ===== */
+.filtre { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: var(--spatiu); }
+.filtru {
+    font: inherit;
+    padding: 0.4em 1.1em;
+    border: 2px solid var(--culoare-principala);
+    border-radius: 999px;
+    background: var(--culoare-suprafata);
+    color: var(--culoare-principala);
+    cursor: pointer;
+}
+.filtru.activ { background: var(--culoare-principala); color: #ffffff; }
+.cautare input { max-width: 320px; }
+#numar-rezultate { color: var(--culoare-text-secundar); font-size: 0.9rem; }
+.indisponibil { opacity: 0.6; }
+.indisponibil-text { margin-top: auto; font-weight: 600; color: var(--culoare-text-secundar); }
+.mesaj-gol { grid-column: 1 / -1; }
+
+/* ===== 23. Starea programului și contorul ===== */
+.stare {
+    display: table;               /* pe un rând separat, centrat */
+    margin: 0 auto var(--spatiu);
+    padding: 0.3em 0.9em;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.stare-deschis { background: #2e8b57; color: #ffffff; }
+.stare-inchis { background: #f3e1d6; color: var(--culoare-text); }
+.contor { display: block; color: var(--culoare-text-secundar); }
+.contor.aproape-plin { color: #c0392b; font-weight: 600; }

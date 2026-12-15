@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meniul Cafenelei Aroma: cafea de specialitate, ceai și deserturi de casă">
+    <title>Meniu | Cafeneaua Aroma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Inter:wght@400;600&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/date.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="antet">
+        <a href="index.html" class="logo"><img src="img/logo.png" alt="Cafeneaua Aroma - acasă" width="120" height="60"></a>
+        <button type="button" class="meniu-buton" aria-expanded="false" aria-controls="navigare">☰ Meniu</button>
+        <nav id="navigare">
+            <ul class="meniu">
+                <li><a href="index.html">Acasă</a></li>
+                <li><a href="meniu.html" aria-current="page">Meniu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Meniul nostru</h1>
+
+        <div class="filtre" role="group" aria-label="Filtrează după categorie">
+            <button type="button" class="filtru activ" data-categorie="toate">Toate</button>
+            <button type="button" class="filtru" data-categorie="cafea">Cafea</button>
+            <button type="button" class="filtru" data-categorie="ceai">Ceai</button>
+            <button type="button" class="filtru" data-categorie="desert">Desert</button>
+        </div>
+
+        <p class="cautare">
+            <label for="cautare">Caută în meniu</label>
+            <input type="search" id="cautare" placeholder="de exemplu: latte">
+        </p>
+
+        <p id="numar-rezultate" aria-live="polite"></p>
+
+        <div class="produse" id="lista-produse">
+            <!-- cardurile sunt generate de js/main.js din datele din js/date.js -->
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="an">2026</span> Cafeneaua Aroma · <a href="mailto:salut@aroma.ro">salut@aroma.ro</a></p>
+    </footer>
+</body>
+</html>

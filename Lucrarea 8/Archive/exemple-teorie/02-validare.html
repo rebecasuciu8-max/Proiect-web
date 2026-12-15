@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validare</title>
+    <link rel="stylesheet" href="_demo.css">
+    <script src="02-validare.js" defer></script>
+</head>
+<body>
+    <h1>Creează un cont</h1>
+    <form id="formular" novalidate>
+        <label for="nume">Nume utilizator (minimum 3 caractere)</label>
+        <input type="text" id="nume" name="nume" aria-describedby="eroare-nume">
+        <p class="eroare" id="eroare-nume" role="alert"></p>
+
+        <label for="varsta">Vârsta (18–99)</label>
+        <input type="number" id="varsta" name="varsta" aria-describedby="eroare-varsta">
+        <p class="eroare" id="eroare-varsta" role="alert"></p>
+
+        <button type="submit">Creează contul</button>
+    </form>
+    <p id="rezultat"></p>
+</body>
+</html>

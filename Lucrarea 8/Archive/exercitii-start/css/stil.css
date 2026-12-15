@@ -1,0 +1,32 @@
+/* stil comun pentru exerciții — nu trebuie modificat */
+body { font-family: Arial, sans-serif; margin: 0; padding: 24px; color: #2b2118; background: #fbf7f2; }
+body.intunecat { background: #2b2118; color: #f3ece4; }
+body.intunecat h1 { color: #d9a441; }
+h1 { color: #6b3e26; margin-top: 0; }
+form, .panou { max-width: 460px; background: #fff; padding: 16px 20px; border-radius: 12px; box-shadow: 0 2px 10px rgb(0 0 0 / .07); color: #2b2118; }
+label { display: block; font-weight: bold; margin-top: 12px; }
+label.bifa { font-weight: normal; }
+input, select, textarea { font: inherit; width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid #c9bcb0; border-radius: 6px; margin-top: 4px; }
+input[type=checkbox] { width: auto; margin-right: 6px; }
+button { font: inherit; padding: 8px 16px; border: 0; border-radius: 8px; background: #6b3e26; color: #fff; cursor: pointer; margin-top: 12px; }
+button:hover { background: #8a5a40; }
+button.sters, button.mic { background: #c0392b; padding: 4px 10px; margin: 0; }
+.eroare { color: #c0392b; font-size: .9rem; min-height: 1.2em; margin: 4px 0 0; }
+input.invalid, select.invalid { border-color: #c0392b; background: #fff6f5; }
+.ok { color: #2e8b57; font-weight: bold; }
+.mesaj { margin-top: 14px; font-weight: bold; }
+ul.lista { list-style: none; padding: 0; max-width: 520px; }
+ul.lista li { background: #fff; border-radius: 8px; padding: 10px 14px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 10px; box-shadow: 0 1px 4px rgb(0 0 0 / .06); color: #2b2118; }
+ul.lista li.facut span.text { text-decoration: line-through; color: #9a8f86; }
+.insigna { font-size: .8rem; padding: 2px 8px; border-radius: 999px; background: #eee; margin-left: 8px; }
+.insigna.mare { background: #f8d7d2; color: #c0392b; }
+.insigna.medie { background: #fdf0d5; color: #8a5a00; }
+.insigna.mica { background: #e3f3e9; color: #2e8b57; }
+.produse { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; max-width: 640px; }
+.produs { background: #fff; padding: 12px; border-radius: 10px; box-shadow: 0 2px 8px rgb(0 0 0 / .06); }
+.produs h3 { margin: 0 0 4px; }
+.produs p { margin: 0 0 6px; color: #6b3e26; font-weight: bold; }
+.produs button { margin-top: 4px; }
+.randuri { display: flex; gap: 12px; }
+.randuri > div { flex: 1; }
+.total { font-size: 1.2rem; font-weight: bold; margin-top: 10px; }

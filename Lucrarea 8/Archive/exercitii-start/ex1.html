@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercițiul 1 — Înscriere</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/ex1.js" defer></script>
+</head>
+<body>
+    <h1>Exercițiul 1 — Înscriere</h1>
+    <form id="formular" novalidate>
+        <label for="nume">Nume utilizator</label>
+        <input type="text" id="nume" name="nume" aria-describedby="eroare-nume">
+        <p class="eroare" id="eroare-nume" role="alert"></p>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" aria-describedby="eroare-email">
+        <p class="eroare" id="eroare-email" role="alert"></p>
+
+        <label for="parola">Parola</label>
+        <input type="password" id="parola" name="parola" aria-describedby="eroare-parola">
+        <p class="eroare" id="eroare-parola" role="alert"></p>
+
+        <label for="confirmare">Confirmă parola</label>
+        <input type="password" id="confirmare" name="confirmare" aria-describedby="eroare-confirmare">
+        <p class="eroare" id="eroare-confirmare" role="alert"></p>
+
+        <label class="bifa"><input type="checkbox" id="acord" name="acord"> Sunt de acord cu regulamentul</label>
+        <p class="eroare" id="eroare-acord" role="alert"></p>
+
+        <button type="submit">Înscrie-mă</button>
+    </form>
+    <p class="mesaj" id="rezultat"></p>
+</body>
+</html>
