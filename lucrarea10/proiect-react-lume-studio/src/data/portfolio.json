@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Quiet Confidence",
+    "category": "Portraits",
+    "year": "2026",
+    "description": "A study of character, stillness and natural light.",
+    "image": "img/portfolio-portrait.svg",
+    "alt": "Editorial portrait placeholder with a softly lit silhouette",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "The Art of Together",
+    "category": "Weddings",
+    "year": "2026",
+    "description": "Honest moments and thoughtful details from an intimate celebration.",
+    "image": "img/portfolio-wedding.svg",
+    "alt": "Wedding editorial placeholder with warm, delicate shapes",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Form & Texture",
+    "category": "Editorial",
+    "year": "2025",
+    "description": "Minimal forms, sculptural shadows and tactile surfaces.",
+    "image": "img/portfolio-editorial.svg",
+    "alt": "Abstract editorial still life placeholder",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "Objects in Focus",
+    "category": "Product",
+    "year": "2025",
+    "description": "A refined visual language for considered objects and brands.",
+    "image": "img/portfolio-product.svg",
+    "alt": "Minimal product photography placeholder",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "After the Light",
+    "category": "Lifestyle",
+    "year": "2025",
+    "description": "A cinematic collection inspired by late afternoon light.",
+    "image": "img/portfolio-lifestyle.svg",
+    "alt": "Atmospheric lifestyle scene placeholder",
+    "featured": false
+  },
+  {
+    "id": 6,
+    "title": "A Gentle Ritual",
+    "category": "Details",
+    "year": "2024",
+    "description": "Small gestures and visual stories, captured with intention.",
+    "image": "img/portfolio-details.svg",
+    "alt": "Close-up detail photography placeholder",
+    "featured": false
+  }
+]
