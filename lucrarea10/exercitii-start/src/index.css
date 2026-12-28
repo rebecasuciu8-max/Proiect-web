@@ -1,0 +1,25 @@
+/* stil comun pentru exerciții — nu trebuie modificat */
+body { font-family: Arial, sans-serif; margin: 0; padding: 24px; color: #2b2118; background: #fbf7f2; }
+h1 { color: #6b3e26; margin-top: 0; }
+h2 { color: #6b3e26; border-bottom: 2px solid #d9a441; padding-bottom: 4px; margin-top: 36px; }
+.exercitiu { max-width: 720px; margin-bottom: 8px; }
+.indicatie { color: #6f6258; font-style: italic; }
+.card { background: #fff; border-radius: 12px; padding: 14px 18px; margin: 10px 0; box-shadow: 0 2px 8px rgb(0 0 0 / .07); }
+.card h3 { margin: 0 0 4px; color: #2b2118; }
+.card p { margin: 2px 0; color: #6f6258; }
+.grila { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.insigna { display: inline-block; font-size: .8rem; padding: 2px 10px; border-radius: 999px; background: #e3f3e9; color: #2e8b57; font-weight: bold; margin-left: 6px; }
+.insigna.gri { background: #eee; color: #888; }
+.insigna.rosu { background: #fde7e4; color: #c0392b; }
+.insigna.auriu { background: #fdf0d5; color: #8a5a00; }
+.panou { border: 2px solid #6b3e26; border-radius: 12px; padding: 10px 16px; margin: 12px 0; background: #fff; }
+.panou > h3 { margin: 0 0 8px; color: #6b3e26; }
+.alerta { padding: 8px 12px; border-radius: 6px; margin: 8px 0; }
+.alerta.info { background: #e8f0fe; color: #1a4fb4; }
+.alerta.succes { background: #e3f3e9; color: #1e6b43; }
+.alerta.eroare { background: #fde7e4; color: #c0392b; }
+table { border-collapse: collapse; background: #fff; width: 100%; }
+th, td { border-bottom: 1px solid #e3d8cc; padding: 8px 12px; text-align: left; }
+th { background: #6b3e26; color: #fff; }
+tr.laborator td { background: #fdf0d5; }
+.gol { color: #6f6258; font-style: italic; }

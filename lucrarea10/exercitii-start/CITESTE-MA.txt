@@ -1,0 +1,7 @@
+Exerciții — Lucrarea 10 (React)
+
+1. Deschideți acest folder în VS Code.
+2. În terminal: npm install        (o singură dată; durează câteva minute)
+3. În terminal: npm run dev        (apoi deschideți adresa afișată, de obicei http://localhost:5173/)
+4. Lucrați în fișierele din src/exercitii (Ex1.jsx ... Ex6.jsx). Cerințele sunt scrise în comentarii.
+5. Datele sunt în src/data. Stilurile (nu se modifică) sunt în src/index.css.
