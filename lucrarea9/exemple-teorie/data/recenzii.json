@@ -1,0 +1,38 @@
+[
+    {
+        "produs": 1,
+        "autor": "Maria",
+        "nota": 5,
+        "text": "Cel mai bun espresso din oraș."
+    },
+    {
+        "produs": 2,
+        "autor": "Radu",
+        "nota": 4,
+        "text": "Lapte perfect, puțin scump."
+    },
+    {
+        "produs": 2,
+        "autor": "Ioana",
+        "nota": 5,
+        "text": "Îmi place mult."
+    },
+    {
+        "produs": 5,
+        "autor": "Dan",
+        "nota": 5,
+        "text": "Cheesecake de vis."
+    },
+    {
+        "produs": 1,
+        "autor": "Elena",
+        "nota": 4,
+        "text": "Intens, așa cum trebuie."
+    },
+    {
+        "produs": 5,
+        "autor": "Vlad",
+        "nota": 3,
+        "text": "Bun, dar prea dulce."
+    }
+]

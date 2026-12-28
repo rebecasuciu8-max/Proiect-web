@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nume": "Espresso",
+        "categorie": "cafea",
+        "pret": 9,
+        "disponibil": true
+    },
+    {
+        "id": 2,
+        "nume": "Flat white",
+        "categorie": "cafea",
+        "pret": 14,
+        "disponibil": true
+    },
+    {
+        "id": 3,
+        "nume": "Latte cu caramel",
+        "categorie": "cafea",
+        "pret": 16,
+        "disponibil": true
+    },
+    {
+        "id": 4,
+        "nume": "Ceai verde",
+        "categorie": "ceai",
+        "pret": 10,
+        "disponibil": false
+    },
+    {
+        "id": 5,
+        "nume": "Cheesecake cu zmeură",
+        "categorie": "desert",
+        "pret": 18,
+        "disponibil": true
+    }
+]

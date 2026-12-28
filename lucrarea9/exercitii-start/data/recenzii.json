@@ -1,0 +1,57 @@
+[
+    {
+        "produs": 1,
+        "autor": "Maria",
+        "nota": 5
+    },
+    {
+        "produs": 1,
+        "autor": "Elena",
+        "nota": 4
+    },
+    {
+        "produs": 2,
+        "autor": "Radu",
+        "nota": 4
+    },
+    {
+        "produs": 2,
+        "autor": "Ioana",
+        "nota": 5
+    },
+    {
+        "produs": 2,
+        "autor": "Dan",
+        "nota": 5
+    },
+    {
+        "produs": 3,
+        "autor": "Vlad",
+        "nota": 3
+    },
+    {
+        "produs": 5,
+        "autor": "Dan",
+        "nota": 5
+    },
+    {
+        "produs": 5,
+        "autor": "Ana",
+        "nota": 4
+    },
+    {
+        "produs": 6,
+        "autor": "Radu",
+        "nota": 4
+    },
+    {
+        "produs": 7,
+        "autor": "Maria",
+        "nota": 5
+    },
+    {
+        "produs": 7,
+        "autor": "Ioana",
+        "nota": 5
+    }
+]

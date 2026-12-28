@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nume": "Ana Popescu",
+        "grupa": "3101",
+        "medie": 9.8
+    },
+    {
+        "id": 2,
+        "nume": "Mihai Ionescu",
+        "grupa": "3101",
+        "medie": 8.45
+    },
+    {
+        "id": 3,
+        "nume": "Elena Pop",
+        "grupa": "3102",
+        "medie": 9.55
+    },
+    {
+        "id": 4,
+        "nume": "Radu Marin",
+        "grupa": "3102",
+        "medie": 7.9
+    },
+    {
+        "id": 5,
+        "nume": "Ioana Dumitru",
+        "grupa": "3103",
+        "medie": 9.1
+    },
+    {
+        "id": 6,
+        "nume": "Andrei Stan",
+        "grupa": "3103",
+        "medie": 6.75
+    },
+    {
+        "id": 7,
+        "nume": "Maria Toma",
+        "grupa": "3101",
+        "medie": 9.95
+    },
+    {
+        "id": 8,
+        "nume": "Vlad Rusu",
+        "grupa": "3102",
+        "medie": 8.05
+    }
+]

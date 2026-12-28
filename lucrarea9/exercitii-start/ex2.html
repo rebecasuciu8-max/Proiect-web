@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercițiul 2 — Adăpostul, din JSON</title>
+    <link rel="stylesheet" href="css/stil.css">
+    <script src="js/ex2.js" defer></script>
+</head>
+<body>
+    <h1>Exercițiul 2 — Adăpostul, din JSON</h1>
+    <div class="bara">
+        <button type="button" class="filtru activ" data-specie="toate">Toate</button>
+        <button type="button" class="filtru" data-specie="caine">Câini</button>
+        <button type="button" class="filtru" data-specie="pisica">Pisici</button>
+        <button type="button" class="filtru" data-specie="iepure">Iepuri</button>
+        <label for="cauta">Nume:</label>
+        <input type="search" id="cauta" placeholder="caută după nume">
+    </div>
+    <p id="stare" class="stare"></p>
+    <button type="button" id="reincearca" hidden>Încearcă din nou</button>
+    <p id="total"></p>
+    <div class="grila" id="animale"></div>
+</body>
+</html>
