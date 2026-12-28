@@ -1,8 +1,0 @@
-Exemple pentru teorie — Lucrarea 10
-
-Fiecare fișier 01-...jsx ... 07-...jsx este conținutul unui fișier src/App.jsx.
-Pentru a rula un exemplu:
-  1. copiați conținutul fișierului în src/App.jsx al proiectului Vite;
-  2. copiați demo.css în src/ și adăugați în src/main.jsx linia:  import "./demo.css";
-     (eliminați importul lui index.css pentru exercițiul de teorie, dacă stilurile se amestecă);
-  3. salvați: pagina se actualizează singură.
